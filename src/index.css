@@ -1,0 +1,96 @@
+
+/* =================================
+   MIDNIGHT ATELIER — DESIGN SYSTEM
+================================= */
+
+:root {
+  font-family: "DM Sans", sans-serif;
+
+  /* Brand colours */
+  --color-bg: #111315;
+  --color-surface: #1b1e21;
+  --color-accent: #c6a875;
+  --color-text: #f2efe8;
+  --color-muted: #92918d;
+  --color-border: #343536;
+
+  /* Typography */
+  --font-display: "Cormorant Garamond", serif;
+  --font-body: "DM Sans", sans-serif;
+
+  /* Layout */
+  --container-width: 1200px;
+  --page-padding: 7%;
+
+  color: var(--color-text);
+  background: var(--color-bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--color-bg);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+}
+
+button,
+a {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: var(--color-accent);
+  color: var(--color-bg);
+}
+
+.container {
+  width: min(
+    calc(100% - 2 * var(--page-padding)),
+    var(--container-width)
+  );
+  margin-inline: auto;
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
